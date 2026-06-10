@@ -1,0 +1,19 @@
+{
+  "name": "desk-pet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Desktop pet app - upload pet videos and get a live desktop companion",
+  "license": "MIT",
+  "scripts": {
+    "dev": "pnpm --filter @desk-pet/desktop dev",
+    "build": "pnpm --filter @desk-pet/shared build && pnpm --filter @desk-pet/desktop build",
+    "generate:sample": "python scripts/generate_sample_pet.py",
+    "postinstall": "pnpm --filter @desk-pet/shared build"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["electron", "esbuild"]
+  }
+}

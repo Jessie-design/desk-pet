@@ -1,0 +1,50 @@
+{
+  "id": "sample-momo",
+  "name": "Momo",
+  "createdAt": "2026-06-09",
+  "scale": 0.9,
+  "animations": {
+    "idle": {
+      "fps": 8,
+      "loop": true,
+      "framesDir": "animations/idle",
+      "flipX": false,
+      "frameCount": 8
+    },
+    "walk": {
+      "fps": 12,
+      "loop": true,
+      "framesDir": "animations/walk",
+      "flipX": true,
+      "frameCount": 12
+    },
+    "groom": {
+      "fps": 10,
+      "loop": true,
+      "framesDir": "animations/groom",
+      "flipX": false,
+      "frameCount": 10
+    },
+    "sleep": {
+      "fps": 6,
+      "loop": true,
+      "framesDir": "animations/sleep",
+      "flipX": false,
+      "frameCount": 6
+    },
+    "happy": {
+      "fps": 12,
+      "loop": false,
+      "framesDir": "animations/happy",
+      "flipX": false,
+      "frameCount": 8
+    }
+  },
+  "behavior": {
+    "walkSpeed": 80,
+    "idleWeight": 40,
+    "walkWeight": 30,
+    "groomWeight": 15,
+    "sleepWeight": 15
+  }
+}
